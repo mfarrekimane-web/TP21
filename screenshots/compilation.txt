@@ -1,0 +1,32 @@
+Accès refusé.
+[INFO] Scanning for projects...
+[ERROR] [ERROR] Some problems were encountered while processing the POMs:
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 594
+[ERROR] 'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-server:jar is missing. @ line 1, column 407
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 1038
+[ERROR] 'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-client:jar is missing. @ line 1, column 730
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 1282
+[ERROR] 'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-client:jar is missing. @ line 1, column 727
+[ERROR] 'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-loadbalancer:jar is missing. @ line 1, column 984
+ @ 
+[ERROR] The build could not read 3 projects -> [Help 1]
+[ERROR]   
+[ERROR]   The project ma.projet:eureka-server:1.0 ([projets]\TP21\eureka-server\pom.xml) has 2 errors
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 594 -> [Help 2]
+[ERROR]     'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-server:jar is missing. @ line 1, column 407
+[ERROR]   
+[ERROR]   The project ma.projet:service-client:1.0 ([projets]\TP21\service-client\pom.xml) has 2 errors
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 1038 -> [Help 2]
+[ERROR]     'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-client:jar is missing. @ line 1, column 730
+[ERROR]   
+[ERROR]   The project ma.projet:service-car:1.0 ([projets]\TP21\service-car\pom.xml) has 3 errors
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 (absent): Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact org.springframework.cloud:spring-cloud-dependencies:pom:2023.0.5 has not been downloaded from it before. @ line 1, column 1282 -> [Help 2]
+[ERROR]     'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-netflix-eureka-client:jar is missing. @ line 1, column 727
+[ERROR]     'dependencies.dependency.version' for org.springframework.cloud:spring-cloud-starter-loadbalancer:jar is missing. @ line 1, column 984
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/ProjectBuildingException
+[ERROR] [Help 2] http://cwiki.apache.org/confluence/display/MAVEN/UnresolvableModelException
